@@ -35,9 +35,10 @@ const Hero = () => {
     }, 8000); // change every 7 seconds
     return () => clearInterval(interval);
   }, [loadedImages]);
+
   return (
     <>
-      <div className="hero relative min-h-screen overflow-hidden">
+      <div id="hero" className="hero relative min-h-screen overflow-hidden">
         {loadedImages.length > 0 && (
           <motion.div
             key={currentImage}
@@ -60,9 +61,15 @@ const Hero = () => {
         <div className="absolute inset-0 bg-black/65"></div>
         <div className="hero-content text-neutral-content text-center">
           <div className="max-w-3xl">
-            <h1 className="mb-5 text-6xl font-bold font-heading">Experience Bangladesh Beyond Expectations</h1>
+            <h1 className="mb-5 text-7xl font-bold font-heading">
+              Experience Bangladesh Beyond Expectations
+            </h1>
             <p className="mb-5">
-              Every corner surprises, every experience inspires, and every journey transforms you. Find your balance amidst thrilling landscapes and peaceful escapes across Bangladesh. Ancient temples, flowing rivers, and lively streets tell tales that only the brave explore.
+              Every corner surprises, every experience inspires, and every
+              journey transforms you. Find your balance amidst thrilling
+              landscapes and peaceful escapes across Bangladesh. Ancient
+              temples, flowing rivers, and lively streets tell tales that only
+              the brave explore.
             </p>
             <button className="btn btn-primary">Get Started</button>
           </div>
