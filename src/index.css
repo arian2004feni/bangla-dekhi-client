@@ -2,3 +2,15 @@
 @plugin "daisyui" {
   themes: light --default;
 }
+
+@import url('https://fonts.googleapis.com/css2?family=Gabriela&family=Rubik:ital,wght@0,300..900;1,300..900&display=swap');
+
+@theme {
+  --font-heading: "Gabriela", serif;
+  --font-body: "Rubik", sans-serif;
+}
+
+
+body {
+  font-family: "Rubik", sans-serif;
+}
